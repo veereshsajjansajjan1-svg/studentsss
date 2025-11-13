@@ -1,0 +1,6 @@
+name=input("enter the name:")
+usn=int(input("enter the usn:"))
+email=input("enter the email:")
+print("Name:",name)
+print("USN:",usn)
+print("Email:",email)
